@@ -1,0 +1,83 @@
+html {
+    padding: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.gridOne {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: lightgray;
+}
+
+.gridTwo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+}
+
+.red-column {
+    background-color: red;
+}
+
+.blue-column {
+    background-color: blue;
+}
+
+.yellow-column {
+    background-color: yellow;
+}
+
+.gridThree {
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    width: 500px;
+    height: 300px;
+    background-color: lightblue;
+}
+
+.ice-image img {
+    width: 500px;
+    height: 225px;
+    object-fit: cover;
+}
+
+.gridFour {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    width: 500px;
+    background-color: green;
+}
+
+#nested-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.gridFive {
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+    width: 500px;
+    background-color: lightgreen;
+}
+
+.snow-images {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+.snow-images img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gridSix {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    width: 500px;
+    background: lightgray;
+    font-family: "Font Awesome\ 5 Free";
+}
+
+.gridSix p {
+    font-family: "Playwrite CU Guides", sans-serif;
+}
